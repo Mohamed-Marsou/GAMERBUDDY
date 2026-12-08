@@ -1,91 +1,89 @@
-# Gamer Buddy website
+# Gamer Buddy: the website
 
-Marketing site, case study and demo-request flow for **Gamer Buddy**, the Windows app that acts as a health diary for your gaming PC.
+The landing page and demo request form for **Gamer Buddy**, a Windows app that acts as a health diary for your gaming PC.
 
-Built with Next.js (App Router), TypeScript and SCSS modules. No UI library and no animation library: all motion is CSS plus one small intersection observer.
+> **Status: in progress.** Not launched yet.
+>
+> **This repository is the website only.** The desktop app is a separate project.
+
+![Why it is different](docs/screenshots/different.webp)
+
+## Screens
+
+| Features | Mascot moods |
+|---|---|
+| ![Features](docs/screenshots/features.webp) | ![Mascot moods](docs/screenshots/moods.webp) |
+| **Case study** | **FAQ** |
+| ![Case study](docs/screenshots/case-study.webp) | ![FAQ](docs/screenshots/faq.webp) |
+
+<img src="docs/screenshots/mobile.webp" width="260" alt="The landing page on a phone">
+
+**Note:** the site still shows the app's earlier design and mascot. It needs updating to match the current app.
 
 ## Run it
 
+You need Node.js 20.9 or newer.
+
 ```bash
 npm install
-cp .env.example .env.local   # then fill in the values you have
-npm run dev                  # http://localhost:3000
+cp .env.example .env.local
+npm run dev
 ```
+
+Then open http://localhost:3000.
 
 ```bash
 npm run typecheck
-npm run build && npm start
+npm run build
+npm start
 ```
 
 ## Pages
 
 | Route | What it is |
 |---|---|
-| `/` | Landing page: hero, problem, why it's different, app tour, features, Axo moods, case study teaser, demo request form, FAQ teaser |
-| `/case-study` | Full case study: brief, personas, design rules, palettes, stack, path to v1 |
-| `/faq` | Grouped FAQ with `FAQPage` structured data |
-| `/support` | Install help, Windows SmartScreen warning, missing FPS, feedback |
+| `/` | Landing page with the app tour and the demo request form |
+| `/case-study` | How the app was designed |
+| `/faq` | Questions and answers |
+| `/support` | Install help |
 | `/changelog` | Build notes |
-| `/privacy`, `/terms` | Legal pages (see "Before launch") |
-| `/thank-you` | Animated "request sent" page (not indexed) |
-| `/api/demo` | Demo request endpoint (POST) |
+| `/privacy`, `/terms` | Legal pages, to be reviewed before launch |
+| `/thank-you` | Shown after a request is sent |
 
-Also included: `sitemap.xml`, `robots.txt`, web manifest, Open Graph image, favicon and Apple icon, 404 and error pages, security headers.
+## Settings
 
-## Demo request flow
-
-1. The form validates on the client and again on the server (`src/lib/demo.ts`).
-2. `POST /api/demo` checks a honeypot field, a minimum fill time and a per-IP limit (5 per hour, in memory).
-3. If `RESEND_API_KEY`, `DEMO_FROM_EMAIL` are set, two emails are sent through Resend: a notification to `DEMO_TO_EMAIL` and a confirmation to the visitor (with the download link when `DEMO_DOWNLOAD_URL` is set).
-4. Without those variables the request is written to the server log, so nothing is lost while email is not configured.
-5. On success the visitor lands on `/thank-you`.
-
-The in-memory rate limit resets on each cold start. For stricter limits use a shared store (for example Upstash Redis).
-
-## Environment variables
-
-See `.env.example`. Everything is optional for local work.
+Everything is optional on your own computer. Put real values in `.env.local`, which is never committed.
 
 | Variable | Purpose |
 |---|---|
-| `NEXT_PUBLIC_SITE_URL` | Canonical URL, sitemap, Open Graph |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Address shown on Support, Privacy, Terms and the footer |
-| `RESEND_API_KEY` | Resend API key |
-| `DEMO_TO_EMAIL` | Inbox that receives requests |
-| `DEMO_FROM_EMAIL` | Verified sender, e.g. `Gamer Buddy <demo@your-domain>` |
-| `DEMO_DOWNLOAD_URL` | Installer link included in the confirmation email |
+| `NEXT_PUBLIC_SITE_URL` | The site's public address |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Contact address shown on the site |
+| `RESEND_API_KEY` | Key for sending email through Resend |
+| `DEMO_TO_EMAIL` | Inbox that receives demo requests |
+| `DEMO_FROM_EMAIL` | Verified sender address |
+| `DEMO_DOWNLOAD_URL` | Installer link sent to the visitor |
+
+Without the email settings, requests are only written to the server log.
 
 ## Deploy
 
-Deploys as-is to Vercel (set the environment variables above). It needs a Node runtime because of the API route.
+Works on Vercel or any host with a Node.js runtime. Add the settings above in the host's dashboard.
 
 ## Before launch
 
-Placeholders and decisions that need real values:
+- Update the screenshots and mascot to the app's current design
+- Set the real site address and contact email
+- Set up email sending and the installer download link
+- Review the privacy policy and terms
 
-- Set `NEXT_PUBLIC_SITE_URL` and `NEXT_PUBLIC_CONTACT_EMAIL` (defaults are examples).
-- Create a Resend account, verify the sending domain, and set the email variables.
-- Host the installer and set `DEMO_DOWNLOAD_URL`.
-- Have the Privacy policy and Terms reviewed against your legal entity and country. They are written as a sensible starting point, with Morocco as governing law.
-- Pricing is intentionally not shown. Add it when decided.
-- The installer is unsigned. Update the FAQ and Support pages when it is code-signed.
-- The male and female variants of the Axo icon are not in the design assets yet; swap them in under `public/images` and `src/app/icon.png`.
+## Folders
 
-## Structure
+| Folder | Contents |
+|---|---|
+| `src/app` | Pages and the demo request endpoint |
+| `src/components` | Page sections |
+| `src/content` | Text for the tour, FAQ and changelog |
+| `public/images` | Images used by the site |
+| `docs` | Pictures for this page |
 
-```
-src/
-  app/            routes, metadata, sitemap, robots, manifest, OG image, API
-  components/     page sections (each with its own .module.scss)
-  config/site.ts  name, URLs, navigation, footer links
-  content/        copy for the tour, comparison, moods, personas, FAQ, changelog
-  lib/            validation and email
-  styles/         design tokens and shared primitives
-public/images/    WebP screenshots and mascot images
-```
-
-Design tokens live in `src/styles/globals.scss` and match the app's dark and light palettes.
-
-## Images
-
-All images are WebP. The screenshots and mascot art are the product's own design assets, not stock photos. See `CREDITS.md` for fonts.
+**Built with:** Next.js, React, TypeScript, SCSS modules. Credits: [CREDITS.md](CREDITS.md).
