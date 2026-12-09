@@ -31,7 +31,7 @@ export function normalise(raw: unknown): DemoInput {
 
 export function validate(input: DemoInput): DemoErrors {
   const errors: DemoErrors = {};
-  if (input.name.length < 2) errors.name = "Please add your name so Axo knows who to greet.";
+  if (input.name.length < 2) errors.name = "Please add your name so your buddy knows who to greet.";
   if (!EMAIL.test(input.email)) errors.email = "That email looks incomplete. Check it and try again.";
   if (!input.agree) errors.agree = "Please tick the box so we can send the demo.";
   return errors;

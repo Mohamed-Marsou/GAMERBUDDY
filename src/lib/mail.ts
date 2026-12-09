@@ -47,7 +47,7 @@ export async function sendDemoEmails(input: DemoInput): Promise<{ delivered: boo
     subject: `Your ${site.name} demo request`,
     text: `Hi ${first}, thanks for asking for the ${site.name} demo. ${download ? `Download it here: ${download}` : "We will email your installer shortly."} Windows may show a SmartScreen warning: click More info, then Run anyway.`,
     html: shell(
-      `<h1 style="margin:0 0 16px;font-size:24px">Hi ${escapeHtml(first)}, Axo got your request.</h1><p>Thanks for asking for the ${site.name} demo.</p>${link}<p style="color:#A9B4D0">Windows may show a SmartScreen warning because the installer is not code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</p>`,
+      `<h1 style="margin:0 0 16px;font-size:24px">Hi ${escapeHtml(first)}, your request is in.</h1><p>Thanks for asking for the ${site.name} demo.</p>${link}<p style="color:#A9B4D0">Windows may show a SmartScreen warning because the installer is not code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</p>`,
     ),
   };
 

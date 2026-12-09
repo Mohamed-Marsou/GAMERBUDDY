@@ -14,7 +14,7 @@
   gap: 18px;
   animation: rise 0.8s var(--ease) both;
 }
-.axo {
+.buddy {
   width: clamp(72px, 14vw, 135px);
   height: auto;
   background: var(--ink-2);
@@ -64,7 +64,7 @@
   }
 }
 @media (min-width: 700px) {
-  .axo {
+  .buddy {
     display: block;
   }
 }

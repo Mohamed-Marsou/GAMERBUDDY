@@ -87,7 +87,7 @@ export function Different() {
           ))}
         </div>
         <div className={`card-dark ${s.honest}`} data-reveal>
-          <Image src="/images/axo-cheer.webp" alt="" width={90} height={82} />
+          <Image src="/images/buddy-volt-cheering.webp" alt="" width={90} height={90} />
           <div>
             <b>It says “not enough data” instead of guessing.</b>
             <p>
@@ -130,12 +130,12 @@ export function Features() {
           <article data-glow data-reveal className={s.tile} style={{ ["--d" as string]: "80ms" }}>
             <span className="eyebrow" style={{ color: "var(--violet-d)" }}>Slowdown detection</span>
             <h3>Catches the heat that slows your PC down.</h3>
-            <p>Near the limit, high load and a dropping clock for 30 seconds: that counts. Slowdowns are counted per week.</p>
+            <p>Near the limit, high load and a dropping clock for 30 seconds: that counts. Slowdowns are counted for each game.</p>
           </article>
           <article data-glow data-reveal className={s.tile}>
             <span className="eyebrow" style={{ color: "var(--blue)" }}>Session timer</span>
             <div className={s.ring} aria-hidden="true"><div>1:00:00</div></div>
-            <p>30 min, 1 h, 2 h, 3 h or custom. It counts only while the game runs. Axo cheers when it ends, with + 10 min one click away.</p>
+            <p>30 min, 1 h, 2 h, 3 h or custom. It counts only while the game runs. Your buddy cheers when it ends, with + 10 min one click away.</p>
           </article>
           <article data-glow data-reveal className={s.tile} style={{ ["--d" as string]: "80ms" }}>
             <span className="eyebrow" style={{ color: "var(--good-d)" }}>Gentle reminders</span>
@@ -145,7 +145,7 @@ export function Features() {
           <article data-glow data-reveal className={s.tile}>
             <span className="eyebrow" style={{ color: "var(--blue)" }}>Steam import</span>
             <h3>Your library in one click.</h3>
-            <p>It reads your Steam files on your PC. No Steam login needed.</p>
+            <p>It looks through Steam, Epic, GOG, Ubisoft and the EA app on your PC, with no login. Or pick a game's file or folder yourself.</p>
           </article>
           <article data-glow data-reveal className={`${s.tile} ${s.w2}`}>
             <span className="eyebrow" style={{ color: "var(--blue)" }}>Your play days</span>

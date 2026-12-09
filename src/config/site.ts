@@ -8,7 +8,7 @@ export const site = {
   maker: "Altio Agency",
   makerUrl: "https://altioagency.com",
   makerPlace: "Tangier, Morocco",
-  updated: "6 December 2026",
+  updated: "9 December 2026",
   year: 2026,
 } as const;
 
@@ -16,7 +16,7 @@ export const nav = [
   { href: "/#tour", label: "The app" },
   { href: "/#different", label: "Why it's different" },
   { href: "/#features", label: "Features" },
-  { href: "/#axo", label: "Axo" },
+  { href: "/#buddy", label: "Your buddy" },
   { href: "/case-study", label: "Case study" },
   { href: "/faq", label: "FAQ" },
 ] as const;
@@ -27,7 +27,7 @@ export const footerColumns = [
     links: [
       { href: "/#tour", label: "App tour" },
       { href: "/#features", label: "Features" },
-      { href: "/#axo", label: "Meet Axo" },
+      { href: "/#buddy", label: "Meet your buddy" },
       { href: "/changelog", label: "Changelog" },
       { href: "/#demo", label: "Request the demo" },
     ],

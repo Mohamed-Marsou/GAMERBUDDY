@@ -6,19 +6,21 @@ The landing page and demo request form for **Gamer Buddy**, a Windows app that a
 >
 > **This repository is the website only.** The desktop app is a separate project.
 
-![Why it is different](docs/screenshots/different.webp)
+![Landing page](docs/screenshots/landing.webp)
 
 ## Screens
 
-| Features | Mascot moods |
+| App tour | Features |
 |---|---|
-| ![Features](docs/screenshots/features.webp) | ![Mascot moods](docs/screenshots/moods.webp) |
+| ![App tour](docs/screenshots/tour.webp) | ![Features](docs/screenshots/features.webp) |
+| **Your buddy** | **Demo request** |
+| ![Your buddy](docs/screenshots/buddy.webp) | ![Demo request](docs/screenshots/demo-request.webp) |
 | **Case study** | **FAQ** |
 | ![Case study](docs/screenshots/case-study.webp) | ![FAQ](docs/screenshots/faq.webp) |
 
 <img src="docs/screenshots/mobile.webp" width="260" alt="The landing page on a phone">
 
-**Note:** the site still shows the app's earlier design and mascot. It needs updating to match the current app.
+The site matches app version 0.1.0: the new screens, the Volt and Nova buddies, and the real feature list. The app pictures use made-up games.
 
 ## Run it
 
@@ -71,7 +73,7 @@ Works on Vercel or any host with a Node.js runtime. Add the settings above in th
 
 ## Before launch
 
-- Update the screenshots and mascot to the app's current design
+- Replace the demo request flow's sample data and check the text again when the app changes
 - Set the real site address and contact email
 - Set up email sending and the installer download link
 - Review the privacy policy and terms

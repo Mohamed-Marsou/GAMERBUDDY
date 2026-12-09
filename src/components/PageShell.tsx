@@ -20,7 +20,7 @@ export default function PageShell({ eyebrow, title, lead, children, prose = fals
             <h1 className="h2">{title}</h1>
             {lead && <p className="lead" style={{ color: "var(--ink-muted)", maxWidth: 640 }}>{lead}</p>}
           </div>
-          <Image className={s.axo} src={`/images/axo-${mood}.webp`} alt="" width={135} height={122} />
+          <Image className={s.buddy} src={`/images/buddy-volt-${{ watch: "watching", cheer: "cheering", worry: "worried", sleep: "sleeping" }[mood]}.webp`} alt="" width={135} height={135} />
         </div>
       </section>
       <div className={`container ${s.body} ${prose ? s.prose : ""}`}>{children}</div>

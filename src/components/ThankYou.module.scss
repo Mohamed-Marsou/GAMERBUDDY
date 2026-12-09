@@ -95,16 +95,16 @@
   transform-origin: top;
   animation: flap 0.6s 0.9s both;
 }
-.axo {
+.buddy {
   position: absolute;
   left: 50%;
   top: 70px;
   margin-left: -62px;
   width: 124px;
   z-index: 3;
-  animation: axo 0.9s 1.7s both cubic-bezier(0.3, 1.4, 0.5, 1);
+  animation: buddy 0.9s 1.7s both cubic-bezier(0.3, 1.4, 0.5, 1);
 }
-.axoImg {
+.buddyImg {
   display: block;
   width: 124px;
   height: auto;
@@ -125,7 +125,7 @@
 
 @keyframes flap { to { transform: rotateX(180deg); } }
 @keyframes letter { to { transform: translateY(-92px); } }
-@keyframes axo {
+@keyframes buddy {
   0% { opacity: 0; transform: translateY(60px) scale(0.5); }
   60% { opacity: 1; transform: translateY(-70px) scale(1.12); }
   100% { opacity: 1; transform: translateY(-56px) scale(1); }

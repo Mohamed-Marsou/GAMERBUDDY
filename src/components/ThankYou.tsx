@@ -37,8 +37,8 @@ export default function ThankYou() {
         {dots.map(([c, x, y], i) => (
           <span key={i} className={s.dot} style={{ background: c, ["--x" as string]: x, ["--y" as string]: y }} />
         ))}
-        <div className={s.axo}>
-          <Image src="/images/axo-cheer.webp" alt="" width={124} height={112} className={s.axoImg} />
+        <div className={s.buddy}>
+          <Image src="/images/buddy-volt-cheering.webp" alt="" width={124} height={124} className={s.buddyImg} />
         </div>
         <div className={s.env}>
           <div className={s.back} />
@@ -55,7 +55,7 @@ export default function ThankYou() {
 
       <div className={s.text}>
         <h1 className={s.a2}>
-          Sent, {who.name}. <span className="it">Axo&apos;s on it.</span>
+          Sent, {who.name}. <span className="it">Your buddy&apos;s on it.</span>
         </h1>
         <p className={s.a3}>
           We will email your demo and install notes to <strong>{who.email}</strong>. Replies usually land within 24 hours.

@@ -48,7 +48,7 @@ export default function Hero() {
           <div className={s.window}>
             <div className={s.titlebar}>
               <span>
-                <Image src="/images/axo-hero.webp" alt="" width={20} height={18} />
+                <Image src="/images/buddy-volt-watching.webp" alt="" width={20} height={20} />
                 Gamer Buddy
               </span>
               <span aria-hidden="true" className={s.ctl}>
@@ -58,17 +58,17 @@ export default function Hero() {
               </span>
             </div>
             <Image
-              src="/images/home-dark.webp"
-              alt="The Gamer Buddy home screen in dark mode: continue playing Neon Drift, live graphics card, processor, memory and FPS tiles, and a heat alert"
+              src="/images/app-home-dark.webp"
+              alt="The Gamer Buddy home screen: continue playing Neon Drift, live graphics card, processor and memory readings, and a health score"
               width={1440}
-              height={1246}
+              height={1000}
               priority
               sizes="(min-width: 1200px) 640px, 92vw"
             />
           </div>
           <LiveChips />
-          <div className={s.axo}>
-            <Image src="/images/axo-hero.webp" alt="Axo, the Gamer Buddy mascot, cheering" width={274} height={248} />
+          <div className={s.buddy}>
+            <Image src="/images/buddy-volt-cheering.webp" alt="Volt, the Gamer Buddy mascot, cheering" width={248} height={248} />
             <p>“Good session. Your PC stayed cool.”</p>
           </div>
         </div>

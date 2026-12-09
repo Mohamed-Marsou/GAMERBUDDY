@@ -23,7 +23,7 @@ export default function Nav() {
     <header className={s.header}>
       <div className={`container ${s.bar}`}>
         <Link href="/" className={s.logo} onClick={() => setOpen(false)}>
-          <Image src="/images/axo-hero.webp" alt="" width={36} height={32} priority />
+          <Image src="/images/buddy-volt-watching.webp" alt="" width={36} height={36} priority />
           <span>{site.name}</span>
         </Link>
         <nav className={s.links} aria-label="Main">

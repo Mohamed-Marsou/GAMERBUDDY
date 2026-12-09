@@ -41,7 +41,7 @@ export default function TermsPage() {
       <p>If you send us feedback or reports, you allow us to use them to improve the product, without obligation to you.</p>
 
       <h2>Third-party software</h2>
-      <p>The app uses open-source components such as LibreHardwareMonitor, SQLite and ScottPlot under their own licences. Fonts (Space Grotesk and Inter) are used under the SIL Open Font License.</p>
+      <p>The app uses open-source components such as LibreHardwareMonitor, SQLite and the .NET runtime under their own licences. This website uses Space Grotesk and Inter under the SIL Open Font License; the app uses the fonts that come with Windows.</p>
 
       <h2>Governing law</h2>
       <p>These terms are governed by the laws of Morocco, and the courts of Tangier have jurisdiction, unless the law of your country gives you stronger rights.</p>

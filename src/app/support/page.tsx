@@ -5,7 +5,7 @@ import { site } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Support",
-  description: "Get help with the Gamer Buddy demo: install steps, the Windows SmartScreen warning, missing FPS and how to send feedback.",
+  description: "Get help with the Gamer Buddy demo: install steps, the Windows SmartScreen warning, missing FPS and how to send us your error log.",
   alternates: { canonical: "/support" },
 };
 
@@ -24,14 +24,15 @@ export default function SupportPage() {
       <ul>
         <li>Run the game in <strong>borderless windowed</strong> mode instead of exclusive full screen.</li>
         <li>Games with kernel-level anti-cheat can block frame events. In that case Gamer Buddy still records heat and load.</li>
+        <li>Some security programs also block the Windows feature that counts frames. If the app says Windows refused it, check your security software.</li>
         <li>Restart Gamer Buddy, then start the game again.</li>
       </ul>
 
       <h2 id="no-cpu-temp">CPU temperature is missing</h2>
-      <p>Reading CPU temperature needs a small extra driver. The last page of the installer links to it. Install it, then restart Gamer Buddy.</p>
+      <p>Reading CPU temperature needs a small extra driver. Setup offers to download it (it is called PawnIO). If you skipped it, get it from Settings, then restart Gamer Buddy.</p>
 
-      <h2 id="feedback">Send feedback</h2>
-      <p>In the app, open Settings, then Send feedback. It creates a zip with the error log, app and Windows versions, your CPU and GPU names and the FPS status. It contains no game history. Email the zip to us.</p>
+      <h2 id="feedback">When something goes wrong</h2>
+      <p>In the app, open Settings, then Open folder, and email us the file errors.log. It lists errors only and contains no game history. Please also tell us what you were doing.</p>
 
       <h2 id="contact">Contact</h2>
       <p>

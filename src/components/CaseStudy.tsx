@@ -106,19 +106,19 @@ export default function CaseStudy({ teaser = false }: { teaser?: boolean }) {
                 ))}
               </div>
               <p className={s.type}>
-                <span>Aa 62 °C</span> Space Grotesk for headings, Inter for text
+                <span>Aa 62 °C</span> Bahnschrift for headings, Segoe UI for text
               </p>
             </div>
           </div>
 
-          <Block n="04 · Under the hood" title="Built native, kept local.">
+          <Block n="04 · Under the hood" title="Built for Windows, kept local.">
             <ul className={s.tags}>
               {stack.map((t) => (
                 <li key={t}>{t}</li>
               ))}
             </ul>
             <p className={s.mut}>
-              Frame rate comes from Windows graphics events, temperatures from hardware sensors, and everything lands in a local database with rollups so charts stay fast. It ships as a self-contained installer, so nothing else needs installing.
+              Frame rate comes from Windows graphics events, temperatures from hardware sensors, and everything lands in a local database with rollups so charts stay fast. The screens are drawn from the design files by Microsoft's WebView2, and the app ships as one self-contained setup file, so nothing else needs installing.
             </p>
           </Block>
 

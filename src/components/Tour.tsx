@@ -97,7 +97,7 @@ export default function Tour() {
             </div>
           </div>
         </div>
-        <p className={s.note}>Every number on these screens is sample data from the design.</p>
+        <p className={s.note}>These pictures show made-up games and sample data.</p>
       </div>
     </section>
   );

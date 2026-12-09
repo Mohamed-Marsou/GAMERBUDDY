@@ -10,7 +10,7 @@ export default function Footer() {
         <div className={s.bandText}>
           <span className="eyebrow">Ready when you are</span>
           <p className={s.bandTitle}>
-            Meet Axo on <span className="it">your own PC.</span>
+            Meet your buddy on <span className="it">your own PC.</span>
           </p>
         </div>
         <Link href="/#demo" className="btn btn-cyan">
@@ -21,7 +21,7 @@ export default function Footer() {
       <div className={`container ${s.grid}`}>
         <div className={s.brand}>
           <Link href="/" className={s.logo}>
-            <Image src="/images/axo-watch.webp" alt="" width={56} height={51} />
+            <Image src="/images/buddy-volt-watching.webp" alt="" width={56} height={56} />
             <span>{site.name}</span>
           </Link>
           <p>{site.tagline}</p>

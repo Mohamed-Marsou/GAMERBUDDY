@@ -32,8 +32,8 @@
 .pop {
   animation: pop 0.6s cubic-bezier(0.3, 1.5, 0.5, 1) both;
 }
-.axo {
-  width: 200px;
+.buddy {
+  width: 220px;
   height: auto;
   animation: float 4s ease-in-out infinite;
 }
@@ -64,6 +64,40 @@
     flex-direction: column;
     gap: 12px;
     color: var(--muted);
+  }
+}
+.pick {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  button {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-start;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: var(--ink-2);
+    color: var(--text);
+    font: 500 14px var(--f-body), sans-serif;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.25s var(--ease), background 0.25s, color 0.25s;
+    b {
+      font: 700 18px var(--f-display), sans-serif;
+    }
+    span {
+      opacity: 0.75;
+    }
+    &:hover {
+      transform: translateY(-2px);
+    }
+    &[aria-pressed="true"] {
+      background: var(--text);
+      color: var(--ink);
+      border-color: var(--text);
+    }
   }
 }
 .moods {

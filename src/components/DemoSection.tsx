@@ -63,21 +63,21 @@ export default function DemoSection() {
             Try it first
           </span>
           <h2 id="demo-title" className="h2">
-            Request the demo. <span className="it" style={{ color: "var(--pink)" }}>Meet Axo on your own PC.</span>
+            Request the demo. <span className="it" style={{ color: "var(--pink)" }}>Meet your buddy on your own PC.</span>
           </h2>
           <p className="lead" style={{ color: "var(--muted)" }}>
             Tell us a little about your setup. We read every request and send the installer by email.
           </p>
           <ol className={s.steps}>
-            <li><b>01</b>The Windows installer, self-contained, around 60 MB.</li>
+            <li><b>01</b>The Windows setup file, self-contained, around 56 MB.</li>
             <li><b>02</b>A 5-line guide, including the Windows &ldquo;More info, Run anyway&rdquo; step.</li>
-            <li><b>03</b>A Send feedback button that zips only logs and PC names. No game history inside.</li>
+            <li><b>03</b>A plain log file you can email us if something goes wrong. Errors only, no game history.</li>
           </ol>
         </div>
 
         <form className={`card-dark ${s.form}`} onSubmit={onSubmit} noValidate data-reveal style={{ ["--d" as string]: "120ms" }}>
           <Field id="f-name" label="Your name" error={errors.name}>
-            <input id="f-name" className={s.input} type="text" autoComplete="name" placeholder="Mohamed" value={v.name} maxLength={80} aria-invalid={!!errors.name} aria-describedby={errors.name ? "f-name-err" : undefined} onChange={(e) => set("name", e.target.value)} />
+            <input id="f-name" className={s.input} type="text" autoComplete="name" placeholder="Alex" value={v.name} maxLength={80} aria-invalid={!!errors.name} aria-describedby={errors.name ? "f-name-err" : undefined} onChange={(e) => set("name", e.target.value)} />
           </Field>
           <Field id="f-email" label="Email" error={errors.email}>
             <input id="f-email" className={s.input} type="email" autoComplete="email" placeholder="you@example.com" value={v.email} maxLength={120} aria-invalid={!!errors.email} aria-describedby={errors.email ? "f-email-err" : undefined} onChange={(e) => set("email", e.target.value)} />

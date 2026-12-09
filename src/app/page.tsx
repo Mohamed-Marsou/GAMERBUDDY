@@ -2,7 +2,7 @@ import Link from "next/link";
 import Hero from "@/components/Hero";
 import { Marquee, Problem, Different, Features } from "@/components/Sections";
 import Tour from "@/components/Tour";
-import AxoMoods from "@/components/AxoMoods";
+import BuddyMoods from "@/components/BuddyMoods";
 import CaseStudy from "@/components/CaseStudy";
 import DemoSection from "@/components/DemoSection";
 import FaqList from "@/components/FaqList";
@@ -17,7 +17,7 @@ export default function Home() {
       <Different />
       <Tour />
       <Features />
-      <AxoMoods />
+      <BuddyMoods />
       <section id="case" className="section section-light">
         <div className="container">
           <CaseStudy teaser />

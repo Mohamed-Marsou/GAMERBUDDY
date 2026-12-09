@@ -25,7 +25,8 @@ export default function PrivacyPage() {
       <h3>In the app</h3>
       <ul>
         <li>Your play history, sessions, settings and covers stay on your PC.</li>
-        <li>The Send feedback button creates a zip (error log, app and Windows versions, CPU and GPU names, FPS status). It does not contain game history. Nothing is sent unless you email it to us.</li>
+        <li>The app asks Steam&apos;s public store for game pictures, using the game&apos;s name, and asks GitHub once a day whether a newer version exists. Neither request carries your play history.</li>
+        <li>If something goes wrong you can email us the errors.log file from the app&apos;s data folder. It lists errors only. Nothing is sent unless you send it.</li>
       </ul>
 
       <h2>Why we use it</h2>
